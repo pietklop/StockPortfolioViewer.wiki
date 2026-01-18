@@ -8,3 +8,4 @@ Create a flex query with the following configuration to update your transactions
 
 ## Dividends
 To transfer dividend data you can create a flex query using the following configuration:
+<img width="933" height="1079" alt="image" src="https://github.com/user-attachments/assets/806746ad-27a1-4c71-b531-10d66a891c98" />
