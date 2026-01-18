@@ -15,3 +15,5 @@ To update the stock prices execute the next steps:
 
 ## Known export issue
 There is known issue while generating the csv files. Sometimes the exported guids are broken up over 2 lines. You can fix this manually by opening and edit the file with notepad.
+`19-04-2021,15:30,19-04-2021,ALPHABET INC. - CLASS A,US02079K3059,DEGIRO transactiekosten,,EUR,"-0,50",EUR,"16092,43",3948681c-5e06-4ea3-
+,,,,,,,,,,,adc3-2703600015d1`
