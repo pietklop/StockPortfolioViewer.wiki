@@ -1,5 +1,5 @@
 ## IBKR imports
-At IBKR you can create custom flex queries to export anything in different formats. The next topics describe how to create the export-flex-queries that will generate compatible csv files that can be imported using this software. The examples do query data of the last 7 calendar days so are created for weekly use.
+At IBKR you can create custom flex queries to export anything in different formats using the web client. The next topics describe how to create the export-flex-queries that will generate compatible csv files that can be imported using this software. The examples do query data of the last 7 calendar days so are created for weekly use.
 
 There are 3 different queries defined to transfer/update data due to your: Transactions, Dividends and Stock prices
 
